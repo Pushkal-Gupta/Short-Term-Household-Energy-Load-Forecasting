@@ -16,6 +16,10 @@ authors:
     affiliation: "School of Computer Science and Engineering, Vellore Institute of Technology, Vellore, India"
     email: kalaavathi.b@vit.ac.in
     orcid: "https://orcid.org/0000-0003-4027-3137"
+  - family-names: Rajan
+    given-names: T.
+    affiliation: "Department of Computing and Engineering, University of West London, RAK Branch Campus, Ras Al Khaimah, UAE"
+    orcid: "https://orcid.org/0009-0000-6602-162X"
 version: "1.0.0"
 doi: "10.5281/zenodo.23493458"
 date-released: "2026-10-20"

@@ -40,13 +40,16 @@ XSL_CANDIDATES = [HERE / "mathml2omml.xsl",
                   Path("/Applications/Microsoft Word.app/Contents/Resources/mathml2omml.xsl")]
 
 TITLE = "Fragmentation, not heterogeneity, drives the accuracy cost of federated household load forecasting"
-AUTHORS = [("Pushkal Gupta", "1"), ("Vanka Kaushik", "1"), ("Kalaavathi B", "1,*")]
+AUTHORS = [("Pushkal Gupta", "1"), ("Vanka Kaushik", "1"), ("Kalaavathi B", "1,*"), ("T. Rajan", "2")]
 AFFILIATIONS = [("1", "School of Computer Science and Engineering, Vellore "
-                      "Institute of Technology, Vellore 632014, Tamil Nadu, India")]
+                      "Institute of Technology, Vellore 632014, Tamil Nadu, India"),
+                ("2", "Department of Computing and Engineering, University of West London, "
+                      "RAK Branch Campus, Ras Al Khaimah, United Arab Emirates")]
 CORRESPONDING = "* Corresponding author: Kalaavathi B, kalaavathi.b@vit.ac.in"
-EMAILS = "E-mail addresses: pushkal.gupta2023@vitstudent.ac.in (P. Gupta), vanka.kaushik2023@vitstudent.ac.in (V. Kaushik)"
+EMAILS = ("E-mail addresses: pushkal.gupta2023@vitstudent.ac.in (P. Gupta), vanka.kaushik2023@vitstudent.ac.in (V. Kaushik),\n"
+          "t.rajan@uwl.ac.ae (T. Rajan)")
 ORCID = ("ORCID: 0009-0004-7032-6847 (P. Gupta), 0009-0003-0735-264X (V. Kaushik),\n"
-         "0000-0003-4027-3137 (Kalaavathi B)")
+         "0000-0003-4027-3137 (Kalaavathi B), 0009-0000-6602-162X (T. Rajan)")
 KEYWORDS = ["federated learning", "load forecasting", "smart meters", "non-IID data", "communication efficiency",
             "personalisation", "Low Carbon London"]
 HEADER = "Manuscript for review"
@@ -711,7 +714,7 @@ def build() -> Path:
         if p.runs:
             p.runs[0].text = HEADER
     cp = doc.core_properties
-    cp.title, cp.author, cp.last_modified_by = TITLE, "Pushkal Gupta; Vanka Kaushik; Kalaavathi B", "Pushkal Gupta"
+    cp.title, cp.author, cp.last_modified_by = TITLE, "Pushkal Gupta; Vanka Kaushik; Kalaavathi B; T. Rajan", "Pushkal Gupta"
     cp.subject, cp.keywords, cp.comments = "Manuscript", "; ".join(KEYWORDS), ""
 
     doc.save(str(OUT))
